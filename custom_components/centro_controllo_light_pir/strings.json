@@ -1,0 +1,98 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "New Light Pir room",
+        "description": "One entry per room. Settings (times, delay, sun elevation) are adjusted later from the device entities.",
+        "data": {
+          "nome": "Room name",
+          "sensori_pir": "PIR sensors",
+          "luci": "Lights to control",
+          "condizioni_attivazione": "Activation conditions (must be OFF)"
+        },
+        "data_description": {
+          "sensori_pir": "If more than one, any of them triggers.",
+          "condizioni_attivazione": "E.g. the main light: if it's on the PIR won't switch on. Controlled lights are already included."
+        }
+      }
+    },
+    "error": {
+      "nome_vuoto": "Enter a name",
+      "nessun_pir": "Select at least one PIR sensor",
+      "nessuna_luce": "Select at least one light"
+    },
+    "abort": {
+      "already_configured": "A room with this name already exists"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Edit room",
+        "data": {
+          "sensori_pir": "PIR sensors",
+          "luci": "Lights to control",
+          "condizioni_attivazione": "Activation conditions (must be OFF)"
+        }
+      }
+    },
+    "error": {
+      "nessun_pir": "Select at least one PIR sensor",
+      "nessuna_luce": "Select at least one light"
+    }
+  },
+  "entity": {
+    "switch": {
+      "modalita_orario": {
+        "name": "Time mode"
+      },
+      "modalita_sole": {
+        "name": "Sun elevation mode"
+      }
+    },
+    "time": {
+      "orario_inizio": {
+        "name": "Start time"
+      },
+      "orario_fine": {
+        "name": "End time"
+      }
+    },
+    "number": {
+      "ritardo_spegnimento": {
+        "name": "Switch-off delay"
+      },
+      "elevazione_inizio": {
+        "name": "Evening sun elevation"
+      },
+      "elevazione_fine": {
+        "name": "Morning sun elevation"
+      }
+    },
+    "sensor": {
+      "countdown": {
+        "name": "Countdown"
+      },
+      "stato": {
+        "name": "Status",
+        "state": {
+          "disattivato": "Disabled",
+          "fuori_fascia": "Out of range",
+          "bloccato": "Blocked",
+          "in_attesa": "Waiting",
+          "acceso": "On",
+          "countdown": "Countdown",
+          "manuale": "Manual"
+        }
+      }
+    },
+    "binary_sensor": {
+      "movimento": {
+        "name": "Motion"
+      },
+      "automazione_attiva": {
+        "name": "Light on by PIR"
+      }
+    }
+  }
+}

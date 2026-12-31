@@ -1,0 +1,15 @@
+{
+  "domain": "centro_controllo_light_pir",
+  "name": "Centro Controllo Light Pir",
+  "codeowners": [
+    "@SalvatoreITA"
+  ],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/SalvatoreITA/Centro-Controllo-Light-Pir",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/SalvatoreITA/Centro-Controllo-Light-Pir/issues",
+  "requirements": [],
+  "version": "2.0.3"
+}
