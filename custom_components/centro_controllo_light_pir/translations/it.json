@@ -1,0 +1,98 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Nuova stanza Light Pir",
+        "description": "Una voce per ogni stanza. Le impostazioni (orari, ritardo, elevazione sole) le regoli poi dalle entità del dispositivo.",
+        "data": {
+          "nome": "Nome stanza",
+          "sensori_pir": "Sensori PIR",
+          "luci": "Luci da comandare",
+          "condizioni_attivazione": "Condizioni di attivazione (devono essere OFF)"
+        },
+        "data_description": {
+          "sensori_pir": "Se ne metti più di uno basta che uno rilevi movimento.",
+          "condizioni_attivazione": "Es. la luce principale: se è accesa il PIR non accende. Le luci comandate sono già incluse."
+        }
+      }
+    },
+    "error": {
+      "nome_vuoto": "Inserisci un nome",
+      "nessun_pir": "Scegli almeno un sensore PIR",
+      "nessuna_luce": "Scegli almeno una luce"
+    },
+    "abort": {
+      "already_configured": "Esiste già una stanza con questo nome"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Modifica stanza",
+        "data": {
+          "sensori_pir": "Sensori PIR",
+          "luci": "Luci da comandare",
+          "condizioni_attivazione": "Condizioni di attivazione (devono essere OFF)"
+        }
+      }
+    },
+    "error": {
+      "nessun_pir": "Scegli almeno un sensore PIR",
+      "nessuna_luce": "Scegli almeno una luce"
+    }
+  },
+  "entity": {
+    "switch": {
+      "modalita_orario": {
+        "name": "Modalità orario"
+      },
+      "modalita_sole": {
+        "name": "Modalità elevazione sole"
+      }
+    },
+    "time": {
+      "orario_inizio": {
+        "name": "Orario inizio funzionamento"
+      },
+      "orario_fine": {
+        "name": "Orario fine funzionamento"
+      }
+    },
+    "number": {
+      "ritardo_spegnimento": {
+        "name": "Ritardo spegnimento"
+      },
+      "elevazione_inizio": {
+        "name": "Elevazione sera"
+      },
+      "elevazione_fine": {
+        "name": "Elevazione mattina"
+      }
+    },
+    "sensor": {
+      "countdown": {
+        "name": "Countdown"
+      },
+      "stato": {
+        "name": "Stato",
+        "state": {
+          "disattivato": "Disattivato",
+          "fuori_fascia": "Fuori fascia",
+          "bloccato": "Bloccato",
+          "in_attesa": "In attesa",
+          "acceso": "Acceso",
+          "countdown": "Spegnimento in corso",
+          "manuale": "Acceso manualmente"
+        }
+      }
+    },
+    "binary_sensor": {
+      "movimento": {
+        "name": "Movimento"
+      },
+      "automazione_attiva": {
+        "name": "Luce accesa da PIR"
+      }
+    }
+  }
+}
